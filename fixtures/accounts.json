@@ -1,0 +1,27 @@
+[
+  {
+    "model": "domains.account",
+    "pk": "550e8400-e29b-41d4-a716-446655440000",
+    "fields": {
+      "name": "Acme Corp",
+      "api_key": "acme_test_key_12345",
+      "timezone": "America/New_York",
+      "event_retention_days": 90,
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "domains.account",
+    "pk": "660e8400-e29b-41d4-a716-446655440001",
+    "fields": {
+      "name": "Beta Inc",
+      "api_key": "beta_test_key_67890",
+      "timezone": "America/Los_Angeles",
+      "event_retention_days": 60,
+      "created_at": "2024-01-15T00:00:00Z",
+      "updated_at": "2024-01-15T00:00:00Z"
+    }
+  }
+]
+
